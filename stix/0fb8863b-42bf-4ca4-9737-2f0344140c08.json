@@ -1,0 +1,73 @@
+{
+  "type": "bundle",
+  "id": "bundle--f6e5ff6d-9278-471f-b6de-ea4e895c7b14",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2393a66a-09de-48b4-9202-a220570b298d",
+      "created": "2026-11-28T15:52:14.000Z",
+      "modified": "2026-11-28T15:52:14.000Z",
+      "name": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "description": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers.",
+      "published": "2026-11-27T17:06:13.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "attack-pattern--704981ae-a3ed-4096-9e58-2d8370d2434f",
+        "attack-pattern--99fea201-6fa1-4205-b41e-92384449a04f"
+      ],
+      "external_references": [
+        {
+          "source_name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution",
+          "description": "Unpatched Cacti zero-day with public PoC gives remote code execution"
+        }
+      ],
+      "labels": []
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--704981ae-a3ed-4096-9e58-2d8370d2434f",
+      "created": "2026-11-28T15:52:14.000Z",
+      "modified": "2026-11-28T15:52:14.000Z",
+      "name": "Command and Scripting Interpreter",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--99fea201-6fa1-4205-b41e-92384449a04f",
+      "created": "2026-11-28T15:52:14.000Z",
+      "modified": "2026-11-28T15:52:14.000Z",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190",
+          "url": "https://attack.mitre.org/techniques/T1190/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    }
+  ]
+}
