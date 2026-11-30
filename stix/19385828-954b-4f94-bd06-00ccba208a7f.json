@@ -1,0 +1,93 @@
+{
+  "type": "bundle",
+  "id": "bundle--1d36193f-237f-4944-ab54-2f62dd575e33",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--2d8aac3d-a507-40a4-8db2-a27f9cb93eb1",
+      "created": "2026-11-30T19:46:57.000Z",
+      "modified": "2026-11-30T19:46:57.000Z",
+      "name": "Danfoss AK-SM 8xxA Series",
+      "description": "The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulnerability Stack-based Buffer Overflow Background Critical Infrastructure Sectors: Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: Denmark Vulnerabilities CVE-2026-129713 A stack-based buffer overflow in an unauthenticated CGI handler of the Danfoss AK-SM 8xxA Series controller allows remote attackers to send specially crafted HTTP/S POST requests, leading to memory corruption, webserver restart and hypothetically potential arbitrary code execution with webserver...",
+      "published": "2026-11-24T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "vulnerability--26c0e474-2bdd-4831-93e5-513f51dfc0a9",
+        "attack-pattern--8bc39f2f-3209-45ef-b21e-90f99da3e293",
+        "attack-pattern--a9257a6e-e7a8-43ca-a261-22ee021903ef"
+      ],
+      "external_references": [
+        {
+          "source_name": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+          "description": "Danfoss AK-SM 8xxA Series"
+        }
+      ],
+      "labels": [
+        "Government",
+        "Critical Infrastructure",
+        "Manufacturing"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--26c0e474-2bdd-4831-93e5-513f51dfc0a9",
+      "created": "2026-11-30T19:46:57.000Z",
+      "modified": "2026-11-30T19:46:57.000Z",
+      "name": "CVE-2026-129713",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-129713",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-129713"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8bc39f2f-3209-45ef-b21e-90f99da3e293",
+      "created": "2026-11-30T19:46:57.000Z",
+      "modified": "2026-11-30T19:46:57.000Z",
+      "name": "Phishing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566",
+          "url": "https://attack.mitre.org/techniques/T1566/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a9257a6e-e7a8-43ca-a261-22ee021903ef",
+      "created": "2026-11-30T19:46:57.000Z",
+      "modified": "2026-11-30T19:46:57.000Z",
+      "name": "Command and Scripting Interpreter",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ]
+    }
+  ]
+}
