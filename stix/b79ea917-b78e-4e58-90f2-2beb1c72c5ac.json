@@ -1,0 +1,101 @@
+{
+  "type": "bundle",
+  "id": "bundle--e2cd036e-c320-45a5-b61d-bdfb3c5baa89",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--bbd358b4-6ae6-4012-9971-47df438a8b57",
+      "created": "2026-12-11T23:58:49.000Z",
+      "modified": "2026-12-11T23:58:49.000Z",
+      "name": "TR-107 - Remote Code Execution in Microsoft IIS (CVE-2026-105519)",
+      "description": "TR-107 - Remote Code Execution in Microsoft IIS (CVE-2026-105519) Introduction On 10 December 2026, Microsoft released out-of-band security updates for CVE-2026-105519, an actively exploited remote code execution vulnerability in Microsoft Internet Information Services (IIS). Prioritise Internet-facing IIS servers and systems hosting sensitive or business-critical applications. Install the applicable update and complete any required restart.12 CVE-2026-105519 is a separate vulnerability from NemesIIS (CVE-2026-142748) and iis2bleed (CVE-2026-145705), which CIRCL covered in TR-106.",
+      "published": "2026-12-11T00:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "vulnerability--64d02356-0eab-4554-bc15-a77a6c297958",
+        "vulnerability--3ac91625-fe6a-4b10-bb5a-35783842c42b",
+        "vulnerability--3728f93a-0d12-4ff5-ba1b-aef45c7743e7",
+        "attack-pattern--7fc60308-81db-4499-a49b-491ffe1e4263"
+      ],
+      "external_references": [
+        {
+          "source_name": "CIRCL (Luxembourg CERT)",
+          "url": "https://www.circl.lu/pub/tr-107",
+          "description": "TR-107 - Remote Code Execution in Microsoft IIS (CVE-2026-105519)"
+        }
+      ],
+      "labels": [
+        "Technology"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--64d02356-0eab-4554-bc15-a77a6c297958",
+      "created": "2026-12-11T23:58:49.000Z",
+      "modified": "2026-12-11T23:58:49.000Z",
+      "name": "CVE-2026-105519",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-105519",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105519"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3ac91625-fe6a-4b10-bb5a-35783842c42b",
+      "created": "2026-12-11T23:58:49.000Z",
+      "modified": "2026-12-11T23:58:49.000Z",
+      "name": "CVE-2026-142748",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-142748",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-142748"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--3728f93a-0d12-4ff5-ba1b-aef45c7743e7",
+      "created": "2026-12-11T23:58:49.000Z",
+      "modified": "2026-12-11T23:58:49.000Z",
+      "name": "CVE-2026-145705",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-145705",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-145705"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--7fc60308-81db-4499-a49b-491ffe1e4263",
+      "created": "2026-12-11T23:58:49.000Z",
+      "modified": "2026-12-11T23:58:49.000Z",
+      "name": "Command and Scripting Interpreter",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ]
+    }
+  ]
+}
