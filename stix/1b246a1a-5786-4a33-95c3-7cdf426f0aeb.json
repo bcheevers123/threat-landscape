@@ -1,0 +1,94 @@
+{
+  "type": "bundle",
+  "id": "bundle--983a7dce-e289-4a33-a3a3-fad62c643fdc",
+  "objects": [
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--20ab1b5c-5849-401d-9926-53c2915277de",
+      "created": "2026-12-22T14:41:19.000Z",
+      "modified": "2026-12-22T14:41:19.000Z",
+      "name": "Inductive Automation Ignition",
+      "description": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations.",
+      "published": "2026-12-17T12:00:00.000Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "vulnerability--d5dfed7e-54b5-4cb7-8001-6297983b0047",
+        "attack-pattern--6b6edb9e-9ebb-4d44-a729-367f842e5832",
+        "attack-pattern--0303c6ba-d191-4b82-9a60-3c945d51bfe6"
+      ],
+      "external_references": [
+        {
+          "source_name": "CISA Advisories",
+          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+          "description": "Inductive Automation Ignition"
+        }
+      ],
+      "labels": [
+        "Energy",
+        "Government",
+        "Critical Infrastructure",
+        "Manufacturing"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--d5dfed7e-54b5-4cb7-8001-6297983b0047",
+      "created": "2026-12-22T14:41:19.000Z",
+      "modified": "2026-12-22T14:41:19.000Z",
+      "name": "CVE-2026-146833",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-146833",
+          "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146833"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6b6edb9e-9ebb-4d44-a729-367f842e5832",
+      "created": "2026-12-22T14:41:19.000Z",
+      "modified": "2026-12-22T14:41:19.000Z",
+      "name": "Phishing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566",
+          "url": "https://attack.mitre.org/techniques/T1566/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0303c6ba-d191-4b82-9a60-3c945d51bfe6",
+      "created": "2026-12-22T14:41:19.000Z",
+      "modified": "2026-12-22T14:41:19.000Z",
+      "name": "Command and Scripting Interpreter",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059",
+          "url": "https://attack.mitre.org/techniques/T1059/"
+        }
+      ],
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "execution"
+        }
+      ]
+    }
+  ]
+}
