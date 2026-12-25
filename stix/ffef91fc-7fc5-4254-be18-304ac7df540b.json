@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--36a39afb-fce6-4f43-bd95-a60e70145eab",
+  "id": "bundle--f0297f6c-e371-454a-baf1-32e4798cc402",
   "objects": [
     {
       "type": "report",
       "spec_version": "2.1",
-      "id": "report--e63a11b3-af0d-45fb-81e2-1a10e20b10c3",
-      "created": "2026-12-24T14:30:40.000Z",
-      "modified": "2026-12-24T14:30:40.000Z",
+      "id": "report--7eaee46d-2063-4e19-874e-a70bc7a014d3",
+      "created": "2026-12-25T14:23:05.000Z",
+      "modified": "2026-12-25T14:23:05.000Z",
       "name": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
       "description": "SMB server (require encryption for all shares): * Registry: set `HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\\EncryptData (DWORD)` to 1 ``` Set-SmbServerConfiguration -EncryptData $true -Force reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\" /v EncryptData /t REG_DWORD /d 1 /f ``` SMB client (reject unencrypted connections): * Registry: set `HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\\RequireEncryption (DWORD)` to 1 ``` Set-SmbClientConfiguration -RequireEncryption $true -Force reg add \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\" /v RequireEncryption /t REG_DWORD /d 1 /f ``` The change takes effect immediately; however, a reboot is recommended to protect sessions established before the change.",
       "published": "2026-12-23T16:00:00.000Z",
@@ -15,9 +15,9 @@
         "threat-report"
       ],
       "object_refs": [
-        "vulnerability--d976a870-8d15-48b5-a103-32aee8610739",
-        "attack-pattern--c672f9f7-a32c-4c42-97cd-ea126e9c5982",
-        "attack-pattern--e55967ab-4ddb-495f-9580-3ac59ccdcef3"
+        "vulnerability--8953c932-8778-4b4f-821a-c549448a0f3d",
+        "attack-pattern--0a1ed4cc-bef1-4221-b16d-eb0f6b543fcf",
+        "attack-pattern--994477a9-aa7b-484c-b1f4-a7334a4e5f6f"
       ],
       "external_references": [
         {
@@ -33,9 +33,9 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
-      "id": "vulnerability--d976a870-8d15-48b5-a103-32aee8610739",
-      "created": "2026-12-24T14:30:40.000Z",
-      "modified": "2026-12-24T14:30:40.000Z",
+      "id": "vulnerability--8953c932-8778-4b4f-821a-c549448a0f3d",
+      "created": "2026-12-25T14:23:05.000Z",
+      "modified": "2026-12-25T14:23:05.000Z",
       "name": "CVE-2026-126983",
       "external_references": [
         {
@@ -48,9 +48,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c672f9f7-a32c-4c42-97cd-ea126e9c5982",
-      "created": "2026-12-24T14:30:40.000Z",
-      "modified": "2026-12-24T14:30:40.000Z",
+      "id": "attack-pattern--0a1ed4cc-bef1-4221-b16d-eb0f6b543fcf",
+      "created": "2026-12-25T14:23:05.000Z",
+      "modified": "2026-12-25T14:23:05.000Z",
       "name": "Command and Scripting Interpreter",
       "external_references": [
         {
@@ -69,9 +69,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e55967ab-4ddb-495f-9580-3ac59ccdcef3",
-      "created": "2026-12-24T14:30:40.000Z",
-      "modified": "2026-12-24T14:30:40.000Z",
+      "id": "attack-pattern--994477a9-aa7b-484c-b1f4-a7334a4e5f6f",
+      "created": "2026-12-25T14:23:05.000Z",
+      "modified": "2026-12-25T14:23:05.000Z",
       "name": "Adversary-in-the-Middle",
       "external_references": [
         {
