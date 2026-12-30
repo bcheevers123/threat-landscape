@@ -1,23 +1,855 @@
 {
-  "generated_at": "2026-12-29T15:31:48.521115Z",
+  "generated_at": "2026-12-30T14:46:03.633335Z",
   "threats": [
     {
-      "id": "d0a8e458-59ed-4dc5-805c-838298e2e17c",
+      "id": "33904c3f-288d-475c-88ae-e2db22c8b774",
+      "title": "Halo security advisory (AV26-1308)",
+      "primary_url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+      "primary_source": "Canadian Centre for Cyber Security",
+      "supporting_sources": [
+        "Microsoft MSRC",
+        "BleepingComputer",
+        "Engadget",
+        "CrowdStrike Blog",
+        "Qualys Security Blog",
+        "The Hacker News",
+        "Dark Reading",
+        "Help Net Security",
+        "Graham Cluley",
+        "TechCrunch"
+      ],
+      "published_at": "2026-12-30T12:44:27Z",
+      "summary": "Serial number: AV26-1308 Date: December 30, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Halo Service Solutions Status Page",
+      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-160777) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Attack pattern consistent with attackers moving laterally through the network. Coverage across 11 independent sources increases analytical confidence.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1534",
+          "technique_name": "Internal Spearphishing",
+          "tactic": "Lateral Movement",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [],
+      "threat_types": [
+        "BEC",
+        "Exploitation",
+        "Vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "malware_families": [],
+      "score": 0.8323,
+      "score_breakdown": {
+        "recency": 0.32,
+        "source_credibility": 0.1656,
+        "corroboration": 0.12,
+        "severity": 0.16,
+        "breadth": 0.0,
+        "actionability": 0.0667,
+        "total": 0.8323
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--9ed67a7d-0210-4b6b-bd4c-508660c986d4",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--e6991578-f5a8-4a58-bcee-cf98a3b6c07b",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Halo security advisory (AV26-1308)",
+            "description": "Serial number: AV26-1308 Date: December 30, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Halo Service Solutions Status Page",
+            "published": "2026-12-30T12:44:27.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "vulnerability--6f86802b-b679-4f6b-a000-ba3f592addaf",
+              "attack-pattern--18949e5f-d712-460c-a40e-e56f3cb72fe6"
+            ],
+            "external_references": [
+              {
+                "source_name": "Canadian Centre for Cyber Security",
+                "url": "https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308",
+                "description": "Halo security advisory (AV26-1308)"
+              }
+            ],
+            "labels": []
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--6f86802b-b679-4f6b-a000-ba3f592addaf",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-160777",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-160777",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-160777"
+              }
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--18949e5f-d712-460c-a40e-e56f3cb72fe6",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Internal Spearphishing",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1534",
+                "url": "https://attack.mitre.org/techniques/T1534/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "lateral-movement"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/33904c3f-288d-475c-88ae-e2db22c8b774.json",
+      "supporting_source_details": [
+        {
+          "name": "Microsoft MSRC",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016"
+        },
+        {
+          "name": "CrowdStrike Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach"
+        },
+        {
+          "name": "Graham Cluley",
+          "url": "https://grahamcluley.com/smashing-security-podcast-498"
+        },
+        {
+          "name": "Qualys Security Blog",
+          "url": "https://blog.qualys.com/category/product-tech"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean"
+        }
+      ],
+      "corroboration_count": 11,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
+      "cve_details": {
+        "CVE-2026-160777": {
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      },
+      "prevalent_days": 0
+    },
+    {
+      "id": "e2b92de0-7a06-45cf-93e5-9ea7377b69f1",
+      "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+      "primary_source": "Microsoft MSRC",
+      "supporting_sources": [
+        "The Washington Post Technology",
+        "SecurityWeek",
+        "ABC News Technology",
+        "Mashable Tech",
+        "BBC News Technology",
+        "Engadget",
+        "The Guardian Technology",
+        "WIRED Security",
+        "Proofpoint Threat Intelligence",
+        "Dark Reading",
+        "TechCrunch"
+      ],
+      "published_at": "2026-12-29T16:00:00Z",
+      "summary": "This is an informational change only.",
+      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-122560) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Coverage across 12 independent sources increases analytical confidence.",
+      "attack_techniques": [],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [],
+      "threat_types": [
+        "Vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-122560"
+      ],
+      "malware_families": [],
+      "score": 0.7976,
+      "score_breakdown": {
+        "recency": 0.272,
+        "source_credibility": 0.1656,
+        "corroboration": 0.12,
+        "severity": 0.2,
+        "breadth": 0.0,
+        "actionability": 0.04,
+        "total": 0.7976
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--4b42df36-3892-4d88-9cff-240cbb826362",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--206dfdbb-5e7a-419d-b97c-3c312dbf32c1",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+            "description": "This is an informational change only.",
+            "published": "2026-12-29T16:00:00.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "vulnerability--42f7d556-88c6-47aa-b627-3db672ace3e9"
+            ],
+            "external_references": [
+              {
+                "source_name": "Microsoft MSRC",
+                "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+                "description": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability"
+              }
+            ],
+            "labels": []
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--42f7d556-88c6-47aa-b627-3db672ace3e9",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-122560",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-122560",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-122560"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/e2b92de0-7a06-45cf-93e5-9ea7377b69f1.json",
+      "supporting_source_details": [
+        {
+          "name": "Proofpoint Threat Intelligence",
+          "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
+        },
+        {
+          "name": "The Washington Post Technology",
+          "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack"
+        },
+        {
+          "name": "BBC News Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "WIRED Security",
+          "url": "https://www.wired.com/story/the-worst-hacks-of-2026"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos"
+        },
+        {
+          "name": "The Guardian Technology",
+          "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
+        },
+        {
+          "name": "ABC News Technology",
+          "url": "https://abcnews.com/Technology/wireStory/watch-supermoon-year-139148438"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358915/lg-just-unveiled-several"
+        },
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/entertainment/biggest-late-night-moments-2026"
+        }
+      ],
+      "corroboration_count": 12,
+      "confidence_note": "Affected countries could not be determined from available text.",
+      "cve_details": {
+        "CVE-2026-122560": {
+          "score": 7.8,
+          "severity": "HIGH",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      },
+      "prevalent_days": 0
+    },
+    {
+      "id": "52aba638-7960-4b24-955d-0139e46e6960",
+      "title": "ARTEX Has Called In Your Access Debt",
+      "primary_url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt",
+      "primary_source": "CrowdStrike Blog",
+      "supporting_sources": [
+        "ABC News Technology",
+        "Mashable Tech",
+        "BBC News Technology",
+        "BleepingComputer",
+        "ZDNet Security",
+        "Engadget",
+        "The Guardian Technology",
+        "TechCrunch",
+        "Infosecurity Magazine",
+        "WIRED Security",
+        "Dark Reading",
+        "Malwarebytes Labs",
+        "Huntress Labs Blog",
+        "NBC News Technology",
+        "Security Affairs",
+        "The New York Times Technology"
+      ],
+      "published_at": "2026-12-30T14:45:42.654004",
+      "summary": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
+      "why_it_matters": "Coverage across 17 independent sources increases analytical confidence.",
+      "attack_techniques": [],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [],
+      "threat_types": [
+        "Other"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.7966,
+      "score_breakdown": {
+        "recency": 0.32,
+        "source_credibility": 0.1566,
+        "corroboration": 0.12,
+        "severity": 0.2,
+        "breadth": 0.0,
+        "actionability": 0.0,
+        "total": 0.7966
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--c66206e6-0967-47e5-84c2-7a860530dea7",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--1275d512-9d4f-410b-af5f-18f16c3162dd",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "ARTEX Has Called In Your Access Debt",
+            "description": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
+            "published": "2026-12-30T14:45:42.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "report--1275d512-9d4f-410b-af5f-18f16c3162dd"
+            ],
+            "external_references": [
+              {
+                "source_name": "CrowdStrike Blog",
+                "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt",
+                "description": "ARTEX Has Called In Your Access Debt"
+              }
+            ],
+            "labels": []
+          }
+        ]
+      },
+      "stix_file": "stix/52aba638-7960-4b24-955d-0139e46e6960.json",
+      "supporting_source_details": [
+        {
+          "name": "Huntress Labs Blog",
+          "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
+        },
+        {
+          "name": "BBC News Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "WIRED Security",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy"
+        },
+        {
+          "name": "The New York Times Technology",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+        },
+        {
+          "name": "Malwarebytes Labs",
+          "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first"
+        },
+        {
+          "name": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+        },
+        {
+          "name": "NBC News Technology",
+          "url": "https://www.today.com/video/singapore-charges-megaspeed-in-alleged-nvidia-chip-scandal-275946565854"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+        },
+        {
+          "name": "ZDNet Security",
+          "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor"
+        },
+        {
+          "name": "ABC News Technology",
+          "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410"
+        },
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments"
+        },
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/life/ana-gabriela-amato-influencer-death"
+        }
+      ],
+      "corroboration_count": 17,
+      "confidence_note": "Affected countries could not be determined from available text.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "78eb29f0-46b9-47bb-9f6d-93fc44f3c767",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "primary_url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "primary_source": "CISA Advisories",
+      "supporting_sources": [
+        "ABC News Technology",
+        "Mashable Tech",
+        "Engadget",
+        "CrowdStrike Blog",
+        "The Guardian Technology",
+        "The Hacker News",
+        "CISA Current Activity",
+        "NBC News Technology",
+        "Security Affairs"
+      ],
+      "published_at": "2026-12-29T12:00:00Z",
+      "summary": "CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+      "why_it_matters": "CISA has formally listed 4 CVE(s) as actively exploited under its Known Exploited Vulnerabilities Catalogue, triggering mandatory patch deadlines for US federal agencies and signalling real-world exploitation risk for all organisations. Primary exposure: Government sector(s). Attack pattern consistent with malicious code running on victim systems. Coverage across 10 independent sources increases analytical confidence.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1059",
+          "technique_name": "Command and Scripting Interpreter",
+          "tactic": "Execution",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Government"
+      ],
+      "threat_types": [
+        "Exploitation",
+        "Vulnerability"
+      ],
+      "cves": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "malware_families": [],
+      "score": 0.779,
+      "score_breakdown": {
+        "recency": 0.208,
+        "source_credibility": 0.171,
+        "corroboration": 0.12,
+        "severity": 0.2,
+        "breadth": 0.0,
+        "actionability": 0.08,
+        "total": 0.779
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--e1038a8b-73b7-414e-a094-b348d12101a5",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--5b0daa64-73c3-4743-b757-c79494af7276",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "description": "CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.",
+            "published": "2026-12-29T12:00:00.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "vulnerability--416783f7-13a1-4861-afd5-7876ec5d07a1",
+              "vulnerability--2f720ab2-cd12-4e83-8346-72deb447e5c8",
+              "vulnerability--f3e0bbb3-0aa6-4607-aa8e-c8847c22ca6c",
+              "vulnerability--91f71cba-cc98-41bc-a5b1-2273a431e5dc",
+              "attack-pattern--8092b91c-9bfe-4a0b-8b2f-4b048c176466"
+            ],
+            "external_references": [
+              {
+                "source_name": "CISA Advisories",
+                "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+                "description": "CISA Adds Four Known Exploited Vulnerabilities to Catalog"
+              }
+            ],
+            "labels": [
+              "Government"
+            ]
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--416783f7-13a1-4861-afd5-7876ec5d07a1",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2020-15175",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2020-15175",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-15175"
+              }
+            ]
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--2f720ab2-cd12-4e83-8346-72deb447e5c8",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-52728",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-52728",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-52728"
+              }
+            ]
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--f3e0bbb3-0aa6-4607-aa8e-c8847c22ca6c",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-149358",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-149358",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-149358"
+              }
+            ]
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--91f71cba-cc98-41bc-a5b1-2273a431e5dc",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-161211",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-161211",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-161211"
+              }
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--8092b91c-9bfe-4a0b-8b2f-4b048c176466",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Command and Scripting Interpreter",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1059",
+                "url": "https://attack.mitre.org/techniques/T1059/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "execution"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/78eb29f0-46b9-47bb-9f6d-93fc44f3c767.json",
+      "supporting_source_details": [
+        {
+          "name": "CISA Current Activity",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "CrowdStrike Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis"
+        },
+        {
+          "name": "The Guardian Technology",
+          "url": "https://www.theguardian.com/science/2026/dec/31/everything-everywhere-not-all-at-once-why-scientists-are-working-to-redefine-the-second"
+        },
+        {
+          "name": "NBC News Technology",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+        },
+        {
+          "name": "ABC News Technology",
+          "url": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome"
+        },
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/life/dec-29-free-tool-battery-home-depot-deal"
+        }
+      ],
+      "corroboration_count": 10,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
+      "cve_details": {
+        "CVE-2020-15175": {
+          "score": 7.4,
+          "severity": "HIGH",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "version": "3.1"
+        },
+        "CVE-2026-52728": {
+          "score": 7.2,
+          "severity": "HIGH",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        "CVE-2026-161211": {
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      },
+      "prevalent_days": 0
+    },
+    {
+      "id": "a0a222ca-18bf-492a-be7b-2acf1d267c7b",
+      "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+      "primary_source": "Microsoft MSRC",
+      "supporting_sources": [
+        "Sky News Technology",
+        "Mashable Tech"
+      ],
+      "published_at": "2026-12-29T16:00:00Z",
+      "summary": "This is an informational change only.",
+      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-69386) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Primary exposure: Technology sector(s). Attack pattern consistent with malicious code running on victim systems. Coverage across 3 independent sources increases analytical confidence.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1059",
+          "technique_name": "Command and Scripting Interpreter",
+          "tactic": "Execution",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Technology"
+      ],
+      "threat_types": [
+        "Vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-69386"
+      ],
+      "malware_families": [],
+      "score": 0.7216,
+      "score_breakdown": {
+        "recency": 0.272,
+        "source_credibility": 0.1656,
+        "corroboration": 0.084,
+        "severity": 0.16,
+        "breadth": 0.0,
+        "actionability": 0.04,
+        "total": 0.7216
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--fdd94738-32d4-4d11-bdf0-821af0268d3a",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--bbc45479-a145-4b5e-9735-28a4434e9bea",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+            "description": "This is an informational change only.",
+            "published": "2026-12-29T16:00:00.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "vulnerability--0ea09dc4-ee7d-4fc7-8dd7-1a1fdc9b42d5",
+              "attack-pattern--96256682-ecb3-4a0b-8e59-1c706e3b6dd9"
+            ],
+            "external_references": [
+              {
+                "source_name": "Microsoft MSRC",
+                "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+                "description": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability"
+              }
+            ],
+            "labels": [
+              "Technology"
+            ]
+          },
+          {
+            "type": "vulnerability",
+            "spec_version": "2.1",
+            "id": "vulnerability--0ea09dc4-ee7d-4fc7-8dd7-1a1fdc9b42d5",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "CVE-2026-69386",
+            "external_references": [
+              {
+                "source_name": "cve",
+                "external_id": "CVE-2026-69386",
+                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-69386"
+              }
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--96256682-ecb3-4a0b-8e59-1c706e3b6dd9",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Command and Scripting Interpreter",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1059",
+                "url": "https://attack.mitre.org/techniques/T1059/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "execution"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/a0a222ca-18bf-492a-be7b-2acf1d267c7b.json",
+      "supporting_source_details": [
+        {
+          "name": "Sky News Technology",
+          "url": "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561"
+        },
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/tech/google-gemini-hack"
+        }
+      ],
+      "corroboration_count": 3,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
+      "cve_details": {
+        "CVE-2026-69386": {
+          "score": 8.8,
+          "severity": "HIGH",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      },
+      "prevalent_days": 0
+    },
+    {
+      "id": "8a9f7ddc-2d3b-4743-b90c-207b648736af",
       "title": "SonicWall security advisory (AV26-1289) \u2013 Update 1",
       "primary_url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
       "primary_source": "Canadian Centre for Cyber Security",
       "supporting_sources": [
-        "The Hacker News",
         "ZDNet Security",
-        "Microsoft MSRC",
-        "Mashable Tech",
-        "Qualys Security Blog",
-        "Help Net Security",
-        "CrowdStrike Blog"
+        "Mashable Tech"
       ],
       "published_at": "2026-12-29T15:05:46Z",
       "summary": "Serial Number: AV26-1289 Date: December 18, 2026 Updated: December 29, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) Update 1 On December 28, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-152654 to their Known Exploited Vulnerabilities (KEV) Catalog. SonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability SonicWall Security Advisory CISA KEV: CVE-2026-152654",
-      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-152654) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Attack pattern consistent with attackers moving laterally through the network. Coverage across 8 independent sources increases analytical confidence.",
+      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-152654) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Attack pattern consistent with attackers moving laterally through the network. Coverage across 3 independent sources increases analytical confidence.",
       "attack_techniques": [
         {
           "technique_id": "T1534",
@@ -39,26 +871,26 @@
         "CVE-2026-152654"
       ],
       "malware_families": [],
-      "score": 0.8456,
+      "score": 0.7216,
       "score_breakdown": {
-        "recency": 0.32,
+        "recency": 0.272,
         "source_credibility": 0.1656,
-        "corroboration": 0.12,
-        "severity": 0.16,
+        "corroboration": 0.084,
+        "severity": 0.12,
         "breadth": 0.0,
         "actionability": 0.08,
-        "total": 0.8456
+        "total": 0.7216
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--acd16240-40fb-4b9a-a355-caafa0e9f4a5",
+        "id": "bundle--8a48c53e-8c11-4270-bfb7-22e9b81c1edf",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--8181db6a-c49c-48a5-bb87-e5e0c21937e0",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
+            "id": "report--b54af161-8707-4ded-84be-73c7a7e40096",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
             "name": "SonicWall security advisory (AV26-1289) \u2013 Update 1",
             "description": "Serial Number: AV26-1289 Date: December 18, 2026 Updated: December 29, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) Update 1 On December 28, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-152654 to their Known Exploited Vulnerabilities (KEV) Catalog. SonicWall SMA 1000 Series Management API Authentication Bypass Vulnerability SonicWall Security Advisory CISA KEV: CVE-2026-152654",
             "published": "2026-12-29T15:05:46.000Z",
@@ -66,8 +898,8 @@
               "threat-report"
             ],
             "object_refs": [
-              "vulnerability--8eeb435b-ef3c-446c-993d-95c37c20eee5",
-              "attack-pattern--0545be66-30d4-4275-a7ee-8e9a409eb5e5"
+              "vulnerability--8134e004-6fcc-450e-987b-333d5aab22cc",
+              "attack-pattern--fead38f2-7dd3-42a1-b928-9d020cebd2d2"
             ],
             "external_references": [
               {
@@ -81,9 +913,9 @@
           {
             "type": "vulnerability",
             "spec_version": "2.1",
-            "id": "vulnerability--8eeb435b-ef3c-446c-993d-95c37c20eee5",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
+            "id": "vulnerability--8134e004-6fcc-450e-987b-333d5aab22cc",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
             "name": "CVE-2026-152654",
             "external_references": [
               {
@@ -96,9 +928,9 @@
           {
             "type": "attack-pattern",
             "spec_version": "2.1",
-            "id": "attack-pattern--0545be66-30d4-4275-a7ee-8e9a409eb5e5",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
+            "id": "attack-pattern--fead38f2-7dd3-42a1-b928-9d020cebd2d2",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
             "name": "Internal Spearphishing",
             "external_references": [
               {
@@ -116,38 +948,18 @@
           }
         ]
       },
-      "stix_file": "stix/d0a8e458-59ed-4dc5-805c-838298e2e17c.json",
+      "stix_file": "stix/8a9f7ddc-2d3b-4743-b90c-207b648736af.json",
       "supporting_source_details": [
         {
-          "name": "Microsoft MSRC",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016"
-        },
-        {
-          "name": "CrowdStrike Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations"
-        },
-        {
-          "name": "Qualys Security Blog",
-          "url": "https://blog.qualys.com/category/product-tech"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-        },
-        {
           "name": "ZDNet Security",
-          "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links"
-        },
-        {
-          "name": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security"
+          "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit"
         },
         {
           "name": "Mashable Tech",
           "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out"
         }
       ],
-      "corroboration_count": 8,
+      "corroboration_count": 3,
       "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
       "cve_details": {
         "CVE-2026-152654": {
@@ -160,1070 +972,38 @@
       "prevalent_days": 0
     },
     {
-      "id": "27898d65-5c89-4079-9f2c-10c54dd3b35a",
-      "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-      "primary_source": "Microsoft MSRC",
-      "supporting_sources": [
-        "ABC News Technology",
-        "The New York Times Technology",
-        "Mashable Tech",
-        "The Guardian Technology",
-        "Dark Reading",
-        "WIRED Security",
-        "Proofpoint Threat Intelligence",
-        "CrowdStrike Blog"
-      ],
-      "published_at": "2026-12-28T16:00:00Z",
-      "summary": "This is an informational change only.",
-      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-122920) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Coverage across 9 independent sources increases analytical confidence.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-122920"
-      ],
-      "malware_families": [],
-      "score": 0.7976,
-      "score_breakdown": {
-        "recency": 0.272,
-        "source_credibility": 0.1656,
-        "corroboration": 0.12,
-        "severity": 0.2,
-        "breadth": 0.0,
-        "actionability": 0.04,
-        "total": 0.7976
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--0555a236-e609-4df1-9566-d4ea6b99818b",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--8f0c604b-f325-4c31-bf47-46dd4db2a16b",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-            "description": "This is an informational change only.",
-            "published": "2026-12-28T16:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "vulnerability--ef8f6746-4623-4232-baed-ce4d38e53501"
-            ],
-            "external_references": [
-              {
-                "source_name": "Microsoft MSRC",
-                "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-                "description": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "vulnerability",
-            "spec_version": "2.1",
-            "id": "vulnerability--ef8f6746-4623-4232-baed-ce4d38e53501",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-122920",
-            "external_references": [
-              {
-                "source_name": "cve",
-                "external_id": "CVE-2026-122920",
-                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-122920"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/27898d65-5c89-4079-9f2c-10c54dd3b35a.json",
-      "supporting_source_details": [
-        {
-          "name": "CrowdStrike Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services"
-        },
-        {
-          "name": "Proofpoint Threat Intelligence",
-          "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-varonis"
-        },
-        {
-          "name": "WIRED Security",
-          "url": "https://www.wired.com/story/the-worst-hacks-of-2026"
-        },
-        {
-          "name": "The New York Times Technology",
-          "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
-        },
-        {
-          "name": "The Guardian Technology",
-          "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027"
-        },
-        {
-          "name": "Dark Reading",
-          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
-        },
-        {
-          "name": "ABC News Technology",
-          "url": "https://abcnews.com/Technology/wireStory/watch-supermoon-year-139148438"
-        },
-        {
-          "name": "Mashable Tech",
-          "url": "https://mashable.com/entertainment/best-british-tv-shows-2026"
-        }
-      ],
-      "corroboration_count": 9,
-      "confidence_note": "Affected countries could not be determined from available text.",
-      "cve_details": {
-        "CVE-2026-122920": {
-          "score": 7.8,
-          "severity": "HIGH",
-          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "version": "3.1"
-        }
-      },
-      "prevalent_days": 0
-    },
-    {
-      "id": "bbee8f44-81dd-455b-934c-af20a0e3d421",
-      "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
-      "primary_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
-      "primary_source": "Microsoft MSRC",
-      "supporting_sources": [
-        "The Record (Recorded Future)",
-        "BBC News Technology",
-        "The New York Times Technology",
-        "SecurityWeek",
-        "Engadget",
-        "The Guardian Technology",
-        "Mashable Tech",
-        "Dark Reading",
-        "BleepingComputer",
-        "Microsoft Security Blog",
-        "WIRED Security",
-        "Security Affairs",
-        "Cyber Scoop"
-      ],
-      "published_at": "2026-12-28T16:00:00Z",
-      "summary": "This is an informational change only.",
-      "why_it_matters": "Covers 1 tracked CVE(s) (CVE-2026-72934) with evidence of active exploitation in the wild\u2014affected software should be patched immediately. Coverage across 14 independent sources increases analytical confidence.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-72934"
-      ],
-      "malware_families": [],
-      "score": 0.7976,
-      "score_breakdown": {
-        "recency": 0.272,
-        "source_credibility": 0.1656,
-        "corroboration": 0.12,
-        "severity": 0.2,
-        "breadth": 0.0,
-        "actionability": 0.04,
-        "total": 0.7976
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--e23a82a8-21cc-42ff-87e7-9d45a7e60cd1",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--78bb1089-d6f4-42fe-9fc1-260fb69ded8f",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
-            "description": "This is an informational change only.",
-            "published": "2026-12-28T16:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "vulnerability--34aa655d-163f-4d81-9105-d983b25c3667"
-            ],
-            "external_references": [
-              {
-                "source_name": "Microsoft MSRC",
-                "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
-                "description": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "vulnerability",
-            "spec_version": "2.1",
-            "id": "vulnerability--34aa655d-163f-4d81-9105-d983b25c3667",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-72934",
-            "external_references": [
-              {
-                "source_name": "cve",
-                "external_id": "CVE-2026-72934",
-                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-72934"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/bbee8f44-81dd-455b-934c-af20a0e3d421.json",
-      "supporting_source_details": [
-        {
-          "name": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js"
-        },
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
-        },
-        {
-          "name": "BBC News Technology",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "WIRED Security",
-          "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program"
-        },
-        {
-          "name": "The New York Times Technology",
-          "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
-        },
-        {
-          "name": "The Record (Recorded Future)",
-          "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
-        },
-        {
-          "name": "The Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
-        },
-        {
-          "name": "Cyber Scoop",
-          "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed"
-        },
-        {
-          "name": "Dark Reading",
-          "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor"
-        },
-        {
-          "name": "Mashable Tech",
-          "url": "https://mashable.com/tech/dec-29-microsoft-visual-studio-professional-2026"
-        }
-      ],
-      "corroboration_count": 14,
-      "confidence_note": "Affected countries could not be determined from available text.",
-      "cve_details": {
-        "CVE-2026-72934": {
-          "score": 7.0,
-          "severity": "HIGH",
-          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "version": "3.1"
-        }
-      },
-      "prevalent_days": 0
-    },
-    {
-      "id": "b80763f8-ef1f-4caa-bbc0-0b6b939e367f",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "primary_url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "primary_source": "CISA Advisories",
-      "supporting_sources": [
-        "The Hacker News",
-        "The Record (Recorded Future)",
-        "The New York Times Technology",
-        "Mashable Tech",
-        "CISA Current Activity",
-        "Security Affairs",
-        "NBC News Technology",
-        "Politico Cybersecurity",
-        "CrowdStrike Blog"
-      ],
-      "published_at": "2026-12-28T12:00:00Z",
-      "summary": "CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.",
-      "why_it_matters": "CISA has formally listed 3 CVE(s) as actively exploited under its Known Exploited Vulnerabilities Catalogue, triggering mandatory patch deadlines for US federal agencies and signalling real-world exploitation risk for all organisations. Primary exposure: Government sector(s). Attack pattern consistent with malicious code running on victim systems. Coverage across 10 independent sources increases analytical confidence.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1059",
-          "technique_name": "Command and Scripting Interpreter",
-          "tactic": "Execution",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [
-        "Government"
-      ],
-      "threat_types": [
-        "Exploitation",
-        "MFA Bypass",
-        "Vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "malware_families": [],
-      "score": 0.779,
-      "score_breakdown": {
-        "recency": 0.208,
-        "source_credibility": 0.171,
-        "corroboration": 0.12,
-        "severity": 0.2,
-        "breadth": 0.0,
-        "actionability": 0.08,
-        "total": 0.779
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--2d2e4f65-6a80-4293-828b-a4c5b898573a",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--671cbdb8-9db3-4d18-89fe-8acb1c464482",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-            "description": "CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.",
-            "published": "2026-12-28T12:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "vulnerability--5bff1d33-bfe1-4204-a3b4-f816198acb69",
-              "vulnerability--d29f1d69-c066-4f0b-8feb-8a7f0925a4a1",
-              "vulnerability--1b9f0c88-b848-4ad7-ba84-25ef28269c23",
-              "attack-pattern--e90d6f29-c18b-4c7b-811f-d4f29554a520"
-            ],
-            "external_references": [
-              {
-                "source_name": "CISA Advisories",
-                "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-                "description": "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
-              }
-            ],
-            "labels": [
-              "Government"
-            ]
-          },
-          {
-            "type": "vulnerability",
-            "spec_version": "2.1",
-            "id": "vulnerability--5bff1d33-bfe1-4204-a3b4-f816198acb69",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-139968",
-            "external_references": [
-              {
-                "source_name": "cve",
-                "external_id": "CVE-2026-139968",
-                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-139968"
-              }
-            ]
-          },
-          {
-            "type": "vulnerability",
-            "spec_version": "2.1",
-            "id": "vulnerability--d29f1d69-c066-4f0b-8feb-8a7f0925a4a1",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-152654",
-            "external_references": [
-              {
-                "source_name": "cve",
-                "external_id": "CVE-2026-152654",
-                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-152654"
-              }
-            ]
-          },
-          {
-            "type": "vulnerability",
-            "spec_version": "2.1",
-            "id": "vulnerability--1b9f0c88-b848-4ad7-ba84-25ef28269c23",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CVE-2026-155261",
-            "external_references": [
-              {
-                "source_name": "cve",
-                "external_id": "CVE-2026-155261",
-                "url": "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-155261"
-              }
-            ]
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--e90d6f29-c18b-4c7b-811f-d4f29554a520",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Command and Scripting Interpreter",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1059",
-                "url": "https://attack.mitre.org/techniques/T1059/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "execution"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/b80763f8-ef1f-4caa-bbc0-0b6b939e367f.json",
-      "supporting_source_details": [
-        {
-          "name": "CISA Current Activity",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "name": "CrowdStrike Blog",
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis"
-        },
-        {
-          "name": "The New York Times Technology",
-          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html"
-        },
-        {
-          "name": "The Record (Recorded Future)",
-          "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
-        },
-        {
-          "name": "Politico Cybersecurity",
-          "url": "https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020"
-        },
-        {
-          "name": "NBC News Technology",
-          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-        },
-        {
-          "name": "Mashable Tech",
-          "url": "https://mashable.com/life/jacknjellify-animation-creator-tools-in-my-bag"
-        }
-      ],
-      "corroboration_count": 10,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {
-        "CVE-2026-139968": {
-          "score": 9.8,
-          "severity": "CRITICAL",
-          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "version": "3.0"
-        },
-        "CVE-2026-152654": {
-          "score": 9.8,
-          "severity": "CRITICAL",
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "version": "3.1"
-        },
-        "CVE-2026-155261": {
-          "score": 7.2,
-          "severity": "HIGH",
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-          "version": "3.1"
-        }
-      },
-      "prevalent_days": 0
-    },
-    {
-      "id": "cc82827d-fe8a-4bd9-8c69-fee0a455981b",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "primary_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "primary_source": "The Hacker News",
-      "supporting_sources": [],
-      "published_at": "2026-12-29T04:18:04Z",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "why_it_matters": "An official security advisory has been published. Prompt patching is strongly recommended before adversaries weaponise the disclosed vulnerability. Attack pattern consistent with adversaries gaining their first foothold in the environment.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day",
-        "Vulnerability"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.7497,
-      "score_breakdown": {
-        "recency": 0.32,
-        "source_credibility": 0.1404,
-        "corroboration": 0.036,
-        "severity": 0.2,
-        "breadth": 0.0,
-        "actionability": 0.0533,
-        "total": 0.7497
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--aa5c5600-63f6-42e8-a66f-9001a0a620e1",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--2d5f4f1c-32ca-452d-8f86-ac28dd0fe119",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-            "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-            "published": "2026-12-29T04:18:04.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--340a4d13-3f37-4be0-88f2-a365e132d7a5"
-            ],
-            "external_references": [
-              {
-                "source_name": "The Hacker News",
-                "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-                "description": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--340a4d13-3f37-4be0-88f2-a365e132d7a5",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/cc82827d-fe8a-4bd9-8c69-fee0a455981b.json",
-      "supporting_source_details": [],
-      "corroboration_count": 1,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "2b4ee437-39fe-4600-af85-43ebc78655da",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "primary_url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-      "primary_source": "SecurityWeek",
-      "supporting_sources": [
-        "The Hacker News"
-      ],
-      "published_at": "2026-12-29T13:00:19Z",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "why_it_matters": "Attack pattern consistent with adversaries gaining their first foothold in the environment. Independently corroborated by a second source.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.724,
-      "score_breakdown": {
-        "recency": 0.32,
-        "source_credibility": 0.144,
-        "corroboration": 0.06,
-        "severity": 0.2,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.724
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--40024eb6-efb3-4610-a465-c30045ea467b",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--c85365bf-290b-46ce-95fc-5c2bc59825a8",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Red Hat Investigating Ansible Galaxy Hack",
-            "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-            "published": "2026-12-29T13:00:19.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--b0be4d5e-6640-49f2-9d43-9fd1165c5141"
-            ],
-            "external_references": [
-              {
-                "source_name": "SecurityWeek",
-                "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-                "description": "Red Hat Investigating Ansible Galaxy Hack"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--b0be4d5e-6640-49f2-9d43-9fd1165c5141",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/2b4ee437-39fe-4600-af85-43ebc78655da.json",
-      "supporting_source_details": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-        }
-      ],
-      "corroboration_count": 2,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "02ecda1d-0d07-4b8e-84c7-0d181e704e53",
-      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "primary_url": "https://isc.sans.edu/diary/rss/33658",
-      "primary_source": "SANS Internet Storm Center",
-      "supporting_sources": [
-        "BleepingComputer",
-        "Malwarebytes Labs",
-        "Engadget",
-        "SecurityWeek"
-      ],
-      "published_at": "2026-12-29T11:22:43Z",
-      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-      "why_it_matters": "Coverage across 5 independent sources increases analytical confidence.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Other"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.713,
-      "score_breakdown": {
-        "recency": 0.32,
-        "source_credibility": 0.153,
-        "corroboration": 0.12,
-        "severity": 0.12,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.713
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--c2226f84-4f78-45bc-a857-c44fec7d8632",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--2c6e4a39-ef54-4420-b627-7f356c2f61b8",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-            "description": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]",
-            "published": "2026-12-29T11:22:43.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "report--2c6e4a39-ef54-4420-b627-7f356c2f61b8"
-            ],
-            "external_references": [
-              {
-                "source_name": "SANS Internet Storm Center",
-                "url": "https://isc.sans.edu/diary/rss/33658",
-                "description": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)"
-              }
-            ],
-            "labels": []
-          }
-        ]
-      },
-      "stix_file": "stix/02ecda1d-0d07-4b8e-84c7-0d181e704e53.json",
-      "supporting_source_details": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
-        },
-        {
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
-        },
-        {
-          "name": "Malwarebytes Labs",
-          "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first"
-        },
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android"
-        }
-      ],
-      "corroboration_count": 5,
-      "confidence_note": "Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "7eb6c08b-f093-464e-a730-7eb40d086ac5",
-      "title": "The year that AI broke mathematics",
-      "primary_url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics",
-      "primary_source": "The Washington Post Technology",
-      "supporting_sources": [
-        "TechCrunch",
-        "The Hacker News",
-        "ABC News Technology",
-        "BBC News Technology",
-        "The New York Times Technology",
-        "ZDNet Security",
-        "The Guardian Technology",
-        "Dark Reading",
-        "Sky News Technology",
-        "BleepingComputer",
-        "Security Affairs",
-        "Cyber Scoop",
-        "NBC News Technology",
-        "Malwarebytes Labs",
-        "Politico Cybersecurity"
-      ],
-      "published_at": "2026-12-29T10:00:00Z",
-      "summary": "Stunning advancements have left mathematicians puzzling over answers they don\u2019t understand \u2014 and wondering what\u2019s left for humans.",
-      "why_it_matters": "Coverage across 16 independent sources increases analytical confidence.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Other"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.7094,
-      "score_breakdown": {
-        "recency": 0.32,
-        "source_credibility": 0.1494,
-        "corroboration": 0.12,
-        "severity": 0.12,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.7094
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--9230bb91-f697-4d82-9e25-4ef2a0249385",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--66f96265-f3ad-4a9c-823e-3abdaac15143",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "The year that AI broke mathematics",
-            "description": "Stunning advancements have left mathematicians puzzling over answers they don\u2019t understand \u2014 and wondering what\u2019s left for humans.",
-            "published": "2026-12-29T10:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "report--66f96265-f3ad-4a9c-823e-3abdaac15143"
-            ],
-            "external_references": [
-              {
-                "source_name": "The Washington Post Technology",
-                "url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics",
-                "description": "The year that AI broke mathematics"
-              }
-            ],
-            "labels": []
-          }
-        ]
-      },
-      "stix_file": "stix/7eb6c08b-f093-464e-a730-7eb40d086ac5.json",
-      "supporting_source_details": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
-        },
-        {
-          "name": "BBC News Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The New York Times Technology",
-          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
-        },
-        {
-          "name": "Malwarebytes Labs",
-          "url": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce"
-        },
-        {
-          "name": "The Guardian Technology",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
-        },
-        {
-          "name": "Politico Cybersecurity",
-          "url": "https://www.politico.com/news/2026/12/24/hackers-christmas-ai-perfect-storm-01227290"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
-        },
-        {
-          "name": "NBC News Technology",
-          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
-        },
-        {
-          "name": "Cyber Scoop",
-          "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up"
-        },
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
-        },
-        {
-          "name": "Dark Reading",
-          "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now"
-        },
-        {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html"
-        },
-        {
-          "name": "ZDNet Security",
-          "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor"
-        },
-        {
-          "name": "Sky News Technology",
-          "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
-        },
-        {
-          "name": "ABC News Technology",
-          "url": "https://abcnews.com/Technology/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204793"
-        }
-      ],
-      "corroboration_count": 16,
-      "confidence_note": "Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "39d046ee-d9c2-409f-975d-9620434dc410",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "primary_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
-      "primary_source": "SecurityWeek",
-      "supporting_sources": [],
-      "published_at": "2026-12-29T10:25:43Z",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "why_it_matters": "A zero-day vulnerability is being actively exploited before a vendor patch is available, leaving all unmitigated installations at immediate and unmitigable risk. Attack pattern consistent with adversaries gaining their first foothold in the environment.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.6867,
-      "score_breakdown": {
-        "recency": 0.32,
-        "source_credibility": 0.144,
-        "corroboration": 0.036,
-        "severity": 0.16,
-        "breadth": 0.0,
-        "actionability": 0.0267,
-        "total": 0.6867
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--04769272-f652-4c2d-be37-b97e92df4d53",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--76d20441-5703-4439-89f9-eda3f9ad5430",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-            "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-            "published": "2026-12-29T10:25:43.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--f10a26ba-30cc-4127-868b-954a42b9f4a5"
-            ],
-            "external_references": [
-              {
-                "source_name": "SecurityWeek",
-                "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
-                "description": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--f10a26ba-30cc-4127-868b-954a42b9f4a5",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/39d046ee-d9c2-409f-975d-9620434dc410.json",
-      "supporting_source_details": [],
-      "corroboration_count": 1,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "06cf0b0e-7021-4160-9eeb-7d920a2b309a",
+      "id": "5f449e96-bca0-43a8-813a-5e316efa7d03",
       "title": "Abuse With RMMs: The Needle in a Haystack",
       "primary_url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting",
       "primary_source": "Palo Alto Unit 42",
       "supporting_sources": [
-        "ABC News Technology",
-        "ZDNet Security",
-        "Mashable Tech",
-        "The Guardian Technology",
-        "Securelist (Kaspersky)",
-        "Tenable Blog",
-        "SentinelOne Blog",
-        "Sky News Technology",
-        "Schneier on Security",
         "SecurityWeek",
-        "Dark Reading",
-        "Security Affairs",
-        "NBC News Technology",
+        "ABC News Technology",
+        "The Guardian Technology",
+        "Schneier on Security",
         "Malwarebytes Labs",
+        "Tenable Blog",
         "Help Net Security",
-        "Huntress Labs Blog",
+        "Securelist (Kaspersky)",
         "TechCrunch",
         "The Hacker News",
-        "BBC News Technology",
-        "The New York Times Technology",
-        "Engadget",
-        "BleepingComputer",
         "Microsoft Security Blog",
-        "WIRED Security",
+        "The New York Times Technology",
+        "BleepingComputer",
+        "BBC News Technology",
+        "The Record (Recorded Future)",
+        "CrowdStrike Blog",
+        "Dark Reading",
+        "NBC News Technology",
+        "SentinelOne Blog",
+        "Mashable Tech",
         "Cyber Scoop",
-        "Sophos X-Ops",
-        "CrowdStrike Blog"
+        "Engadget",
+        "Security Affairs"
       ],
       "published_at": "2026-12-28T15:00:14Z",
       "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
-      "why_it_matters": "Coverage across 28 independent sources increases analytical confidence.",
+      "why_it_matters": "Coverage across 24 independent sources increases analytical confidence.",
       "attack_techniques": [],
       "attribution": [],
       "countries_affected": [],
@@ -1246,14 +1026,14 @@
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--528cc653-8f38-484b-b550-4090ba699bb5",
+        "id": "bundle--ec3dd40f-455b-4449-8e94-173ae774f7e3",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--706adabd-5d25-4853-8839-539e0aba954a",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
+            "id": "report--64cbaab7-8035-4538-994f-ea56f379138a",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
             "name": "Abuse With RMMs: The Needle in a Haystack",
             "description": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
             "published": "2026-12-28T15:00:14.000Z",
@@ -1261,7 +1041,7 @@
               "threat-report"
             ],
             "object_refs": [
-              "report--706adabd-5d25-4853-8839-539e0aba954a"
+              "report--64cbaab7-8035-4538-994f-ea56f379138a"
             ],
             "external_references": [
               {
@@ -1274,7 +1054,7 @@
           }
         ]
       },
-      "stix_file": "stix/06cf0b0e-7021-4160-9eeb-7d920a2b309a.json",
+      "stix_file": "stix/5f449e96-bca0-43a8-813a-5e316efa7d03.json",
       "supporting_source_details": [
         {
           "name": "CrowdStrike Blog",
@@ -1289,20 +1069,12 @@
           "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
         },
         {
-          "name": "Sophos X-Ops",
-          "url": "https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling"
-        },
-        {
           "name": "SentinelOne Blog",
           "url": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition"
         },
         {
-          "name": "Huntress Labs Blog",
-          "url": "https://www.huntress.com/blog/an-msp-incident-response-playbook"
-        },
-        {
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january"
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
         },
         {
           "name": "Tenable Blog",
@@ -1310,27 +1082,216 @@
         },
         {
           "name": "BBC News Technology",
-          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "WIRED Security",
-          "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place"
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The New York Times Technology",
-          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
         },
         {
           "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
+        },
+        {
+          "name": "The Record (Recorded Future)",
+          "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+        },
+        {
+          "name": "Securelist (Kaspersky)",
+          "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579"
         },
         {
           "name": "Malwarebytes Labs",
           "url": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026"
         },
         {
-          "name": "Securelist (Kaspersky)",
-          "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579"
+          "name": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+        },
+        {
+          "name": "NBC News Technology",
+          "url": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+        },
+        {
+          "name": "Cyber Scoop",
+          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html"
+        },
+        {
+          "name": "Dark Reading",
+          "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention"
+        },
+        {
+          "name": "ABC News Technology",
+          "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+        },
+        {
+          "name": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2359214/grado-gw200-review"
+        },
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/tech/dec-30-hostdeal-unlimited-plan-lifetime-subscription"
+        }
+      ],
+      "corroboration_count": 24,
+      "confidence_note": "Affected countries could not be determined from available text.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "989f0f74-9b51-4b7c-a1e9-323484e0b57f",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "primary_url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+      "primary_source": "Krebs on Security",
+      "supporting_sources": [
+        "SecurityWeek",
+        "ABC News Technology",
+        "Sky News Technology",
+        "The Guardian Technology",
+        "Schneier on Security",
+        "ZDNet Security",
+        "Help Net Security",
+        "TechCrunch",
+        "The Hacker News",
+        "The New York Times Technology",
+        "BBC News Technology",
+        "The Record (Recorded Future)",
+        "CrowdStrike Blog",
+        "Dark Reading",
+        "NBC News Technology",
+        "Sophos X-Ops",
+        "Mashable Tech",
+        "Cyber Scoop",
+        "Engadget"
+      ],
+      "published_at": "2026-12-29T23:17:21Z",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026.",
+      "why_it_matters": "Attack pattern consistent with adversaries gaining their first foothold in the environment. Coverage across 20 independent sources increases analytical confidence.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1189",
+          "technique_name": "Drive-by Compromise",
+          "tactic": "Initial Access",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [
+        "United States"
+      ],
+      "companies_affected": [],
+      "industries_affected": [],
+      "threat_types": [
+        "Other"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.6704,
+      "score_breakdown": {
+        "recency": 0.272,
+        "source_credibility": 0.1584,
+        "corroboration": 0.12,
+        "severity": 0.12,
+        "breadth": 0.0,
+        "actionability": 0.0,
+        "total": 0.6704
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--adef2139-c571-4625-b49c-23f1797739f1",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--9b557217-98e6-44b9-9b80-6821aeb8d2b0",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Happy 17th Birthday to KrebsOnSecurity.com",
+            "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026.",
+            "published": "2026-12-29T23:17:21.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "attack-pattern--7492feef-2894-41ef-a086-85c186a31da4"
+            ],
+            "external_references": [
+              {
+                "source_name": "Krebs on Security",
+                "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+                "description": "Happy 17th Birthday to KrebsOnSecurity.com"
+              }
+            ],
+            "labels": []
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--7492feef-2894-41ef-a086-85c186a31da4",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Drive-by Compromise",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1189",
+                "url": "https://attack.mitre.org/techniques/T1189/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "initial-access"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/989f0f74-9b51-4b7c-a1e9-323484e0b57f.json",
+      "supporting_source_details": [
+        {
+          "name": "CrowdStrike Blog",
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture"
+        },
+        {
+          "name": "Schneier on Security",
+          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
+        },
+        {
+          "name": "Sophos X-Ops",
+          "url": "https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling"
+        },
+        {
+          "name": "BBC News Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times Technology",
+          "url": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+        },
+        {
+          "name": "The Record (Recorded Future)",
+          "url": "https://therecord.media/wyoming-state-government-cyberattacks"
         },
         {
           "name": "The Guardian Technology",
@@ -1338,39 +1299,35 @@
         },
         {
           "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield"
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
         },
         {
           "name": "NBC News Technology",
-          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
-        },
-        {
-          "name": "Cyber Scoop",
-          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers"
+          "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915"
         },
         {
           "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+        },
+        {
+          "name": "Cyber Scoop",
+          "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo"
         },
         {
           "name": "Dark Reading",
           "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
         },
         {
-          "name": "Security Affairs",
-          "url": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html"
-        },
-        {
           "name": "ZDNet Security",
-          "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update"
+          "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options"
         },
         {
           "name": "Sky News Technology",
-          "url": "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377"
+          "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
         },
         {
           "name": "ABC News Technology",
-          "url": "https://abcnews.com/Technology/wireStory/investors-brace-wild-2027-us-curbs-tumbling-stocks-139203524"
+          "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
         },
         {
           "name": "Help Net Security",
@@ -1378,32 +1335,209 @@
         },
         {
           "name": "Engadget",
-          "url": "https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point"
+          "url": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy"
         },
         {
           "name": "Mashable Tech",
-          "url": "https://mashable.com/life/smosh-winter-games-interview-anthony-padilla-ian-hecox-anders-norberg"
+          "url": "https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai"
         }
       ],
-      "corroboration_count": 28,
+      "corroboration_count": 20,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "fe09480e-0991-4509-9c53-0ed2a3412e3f",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "primary_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+      "primary_source": "SecurityWeek",
+      "supporting_sources": [],
+      "published_at": "2026-12-30T09:06:43Z",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners. Primary exposure: Insurance sector(s).",
+      "attack_techniques": [],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Insurance"
+      ],
+      "threat_types": [
+        "Data Breach"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.6533,
+      "score_breakdown": {
+        "recency": 0.32,
+        "source_credibility": 0.144,
+        "corroboration": 0.036,
+        "severity": 0.12,
+        "breadth": 0.0333,
+        "actionability": 0.0,
+        "total": 0.6533
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--093d2d51-51b9-4287-93f3-e40f04993ae9",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--b568efaf-c13d-469a-8d9b-c1c140dd82f1",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Oscar Health Data Breaches Impact 8.1 Million People",
+            "description": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+            "published": "2026-12-30T09:06:43.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "report--b568efaf-c13d-469a-8d9b-c1c140dd82f1"
+            ],
+            "external_references": [
+              {
+                "source_name": "SecurityWeek",
+                "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+                "description": "Oscar Health Data Breaches Impact 8.1 Million People"
+              }
+            ],
+            "labels": [
+              "Insurance"
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/fe09480e-0991-4509-9c53-0ed2a3412e3f.json",
+      "supporting_source_details": [],
+      "corroboration_count": 1,
       "confidence_note": "Affected countries could not be determined from available text.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "a1042a88-f4d1-442f-b0a7-e1fea43bb8c2",
+      "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+      "primary_url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+      "primary_source": "Security Affairs",
+      "supporting_sources": [
+        "Mashable Tech"
+      ],
+      "published_at": "2026-12-30T09:53:16Z",
+      "summary": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. According to iVerify\u2019s threat intelligence team, attackers are now sharing and reselling this technique to other cybercriminals, turning [\u2026]",
+      "why_it_matters": "Primary exposure: Finance sector(s). Attack pattern consistent with adversaries maintaining remote control of compromised hosts. Independently corroborated by a second source.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1071",
+          "technique_name": "Application Layer Protocol",
+          "tactic": "Command and Control",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Finance"
+      ],
+      "threat_types": [
+        "Other"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.6404,
+      "score_breakdown": {
+        "recency": 0.32,
+        "source_credibility": 0.1404,
+        "corroboration": 0.06,
+        "severity": 0.12,
+        "breadth": 0.0,
+        "actionability": 0.0,
+        "total": 0.6404
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--46c70c0c-1175-4216-88f8-9a443dea7760",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--197aaecf-46a7-4b05-8c00-da46e102a094",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+            "description": "iPhone stealer P7 hides command servers inside popular logos, stealing passwords, crypto wallets and private messages across 90+ countries. P7 is iPhone stealer that hides its command servers inside images of stolen Nike, Facebook and Telegram logos. According to iVerify\u2019s threat intelligence team, attackers are now sharing and reselling this technique to other cybercriminals, turning [\u2026]",
+            "published": "2026-12-30T09:53:16.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "attack-pattern--aaa8a913-c37d-4670-b439-0359e1f4bc1a"
+            ],
+            "external_references": [
+              {
+                "source_name": "Security Affairs",
+                "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html",
+                "description": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos"
+              }
+            ],
+            "labels": [
+              "Finance"
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--aaa8a913-c37d-4670-b439-0359e1f4bc1a",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Application Layer Protocol",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1071",
+                "url": "https://attack.mitre.org/techniques/T1071/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "command-and-control"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/a1042a88-f4d1-442f-b0a7-e1fea43bb8c2.json",
+      "supporting_source_details": [
+        {
+          "name": "Mashable Tech",
+          "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-29-2026"
+        }
+      ],
+      "corroboration_count": 2,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
       "cve_details": {},
       "prevalent_days": 0
     }
   ],
   "mainstream_threats": [
     {
-      "id": "9bb30bd3-faaf-4897-a731-89a650e426e0",
+      "id": "d76f8ae6-68f4-4462-9928-d0d9f051f842",
       "title": "90+ Data Breach Statistics for 2027 (+ What They Mean)",
       "primary_url": "https://www.huntress.com/blog/data-breach-statistics",
       "primary_source": "Huntress Labs Blog",
       "supporting_sources": [
-        "The Hacker News",
-        "Mashable Tech"
+        "Cyber Scoop",
+        "NBC News Technology",
+        "Engadget",
+        "The Hacker News"
       ],
       "published_at": "2026-12-28T17:00:00Z",
       "summary": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.",
-      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners. Coverage across 3 independent sources increases analytical confidence.",
+      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners. Coverage across 5 independent sources increases analytical confidence.",
       "attack_techniques": [],
       "attribution": [],
       "countries_affected": [],
@@ -1414,26 +1548,26 @@
       ],
       "cves": [],
       "malware_families": [],
-      "score": 0.683,
+      "score": 0.693,
       "score_breakdown": {
-        "recency": 0.34,
+        "recency": 0.26,
         "source_credibility": 0.083,
-        "corroboration": 0.21,
+        "corroboration": 0.3,
         "severity": 0.05,
         "breadth": 0.0,
         "actionability": 0.0,
-        "total": 0.683
+        "total": 0.693
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--8f2f5555-7065-4e83-823a-18a1f1adbbc6",
+        "id": "bundle--9cf02477-ef95-4f33-b63a-6d0e1bbb9650",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--6a7bae43-154e-4a24-a937-018f1d0b9b0e",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
+            "id": "report--7f5e8cb8-d625-4f3e-a959-cd55c11c2752",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
             "name": "90+ Data Breach Statistics for 2027 (+ What They Mean)",
             "description": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.",
             "published": "2026-12-28T17:00:00.000Z",
@@ -1441,7 +1575,7 @@
               "threat-report"
             ],
             "object_refs": [
-              "report--6a7bae43-154e-4a24-a937-018f1d0b9b0e"
+              "report--7f5e8cb8-d625-4f3e-a959-cd55c11c2752"
             ],
             "external_references": [
               {
@@ -1454,82 +1588,94 @@
           }
         ]
       },
-      "stix_file": "stix/9bb30bd3-faaf-4897-a731-89a650e426e0.json",
+      "stix_file": "stix/d76f8ae6-68f4-4462-9928-d0d9f051f842.json",
       "supporting_source_details": [
+        {
+          "name": "NBC News Technology",
+          "url": "https://www.nbcnews.com/nightly-news/video/warning-for-parents-over-a-i-toys-275872837839"
+        },
         {
           "name": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
         },
         {
-          "name": "Mashable Tech",
-          "url": "https://mashable.com/entertainment/dec-28-prime-video-add-on-streaming-deals"
+          "name": "Cyber Scoop",
+          "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu"
         }
       ],
-      "corroboration_count": 3,
+      "corroboration_count": 5,
       "confidence_note": "Affected countries could not be determined from available text.",
       "cve_details": {},
       "prevalent_days": 0
     },
     {
-      "id": "5f6c2ff1-875d-40b4-bf07-14e96f136a5a",
-      "title": "Citrix says breach exposed customers\u2019 device management credentials",
-      "primary_url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-      "primary_source": "The Record (Recorded Future)",
+      "id": "fe09480e-0991-4509-9c53-0ed2a3412e3f",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "primary_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+      "primary_source": "SecurityWeek",
       "supporting_sources": [],
-      "published_at": "2026-12-29T13:30:00Z",
-      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees\u2019 phones and laptops.",
-      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners.",
+      "published_at": "2026-12-30T09:06:43Z",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners. Primary exposure: Insurance sector(s).",
       "attack_techniques": [],
       "attribution": [],
       "countries_affected": [],
       "companies_affected": [],
-      "industries_affected": [],
+      "industries_affected": [
+        "Insurance"
+      ],
       "threat_types": [
-        "Other"
+        "Data Breach"
       ],
       "cves": [],
       "malware_families": [],
-      "score": 0.645,
+      "score": 0.6867,
       "score_breakdown": {
         "recency": 0.4,
         "source_credibility": 0.08,
         "corroboration": 0.09,
-        "severity": 0.075,
-        "breadth": 0.0,
+        "severity": 0.1,
+        "breadth": 0.0167,
         "actionability": 0.0,
-        "total": 0.645
+        "total": 0.6867
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--74755776-a247-4867-80d0-e28f31240009",
+        "id": "bundle--de948fc8-aaaf-41cd-b9d9-005cdb1147b8",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--912ca22f-4d74-47d5-a6b2-88b36d14d25b",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Citrix says breach exposed customers\u2019 device management credentials",
-            "description": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees\u2019 phones and laptops.",
-            "published": "2026-12-29T13:30:00.000Z",
+            "id": "report--dafe1d68-b750-45c6-945a-6d8e80f47427",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Oscar Health Data Breaches Impact 8.1 Million People",
+            "description": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+            "published": "2026-12-30T09:06:43.000Z",
             "report_types": [
               "threat-report"
             ],
             "object_refs": [
-              "report--912ca22f-4d74-47d5-a6b2-88b36d14d25b"
+              "report--dafe1d68-b750-45c6-945a-6d8e80f47427"
             ],
             "external_references": [
               {
-                "source_name": "The Record (Recorded Future)",
-                "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
-                "description": "Citrix says breach exposed customers\u2019 device management credentials"
+                "source_name": "SecurityWeek",
+                "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+                "description": "Oscar Health Data Breaches Impact 8.1 Million People"
               }
             ],
-            "labels": []
+            "labels": [
+              "Insurance"
+            ]
           }
         ]
       },
-      "stix_file": "stix/5f6c2ff1-875d-40b4-bf07-14e96f136a5a.json",
+      "stix_file": "stix/fe09480e-0991-4509-9c53-0ed2a3412e3f.json",
       "supporting_source_details": [],
       "corroboration_count": 1,
       "confidence_note": "Affected countries could not be determined from available text.",
@@ -1537,27 +1683,25 @@
       "prevalent_days": 0
     },
     {
-      "id": "f5cf6f0d-314f-4258-a98a-ece8579d2133",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "primary_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+      "id": "5dee2e9e-86d4-4345-8ddf-cba47cf57fd3",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "primary_url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
       "primary_source": "BleepingComputer",
       "supporting_sources": [
-        "Sky News Technology"
+        "The Hacker News"
       ],
-      "published_at": "2026-12-29T09:16:32Z",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
-      "why_it_matters": "Primary exposure: Government sector(s). Independently corroborated by a second source.",
+      "published_at": "2026-12-30T09:16:32Z",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+      "why_it_matters": "Primary exposure: Finance sector(s). Independently corroborated by a second source.",
       "attack_techniques": [],
       "attribution": [],
-      "countries_affected": [
-        "United States"
-      ],
+      "countries_affected": [],
       "companies_affected": [],
       "industries_affected": [
-        "Government"
+        "Finance"
       ],
       "threat_types": [
-        "MFA Bypass"
+        "Other"
       ],
       "cves": [],
       "malware_families": [],
@@ -1573,28 +1717,103 @@
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--88dbba3d-9595-4fa7-8cac-95d707335a7b",
+        "id": "bundle--692fcd68-7526-448b-bc14-1dcfbf37a628",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--790d8d54-cd57-4b95-be8b-69417f3d53c9",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "CISA confirms SonicWall auth bypass now exploited in attacks",
-            "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday.",
-            "published": "2026-12-29T09:16:32.000Z",
+            "id": "report--caa37c5d-1516-4082-8386-66c72062e138",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Coinbase says Christmas Day hack didn't affect customer funds",
+            "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+            "published": "2026-12-30T09:16:32.000Z",
             "report_types": [
               "threat-report"
             ],
             "object_refs": [
-              "report--790d8d54-cd57-4b95-be8b-69417f3d53c9"
+              "report--caa37c5d-1516-4082-8386-66c72062e138"
             ],
             "external_references": [
               {
                 "source_name": "BleepingComputer",
-                "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
-                "description": "CISA confirms SonicWall auth bypass now exploited in attacks"
+                "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+                "description": "Coinbase says Christmas Day hack didn't affect customer funds"
+              }
+            ],
+            "labels": [
+              "Finance"
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/5dee2e9e-86d4-4345-8ddf-cba47cf57fd3.json",
+      "supporting_source_details": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+        }
+      ],
+      "corroboration_count": 2,
+      "confidence_note": "Affected countries could not be determined from available text.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "6e81a648-56d7-4fae-95ee-119bcff033f5",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "primary_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+      "primary_source": "SecurityWeek",
+      "supporting_sources": [],
+      "published_at": "2026-12-30T07:23:20Z",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners. Primary exposure: Government sector(s).",
+      "attack_techniques": [],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Government"
+      ],
+      "threat_types": [
+        "Data Breach"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.62,
+      "score_breakdown": {
+        "recency": 0.4,
+        "source_credibility": 0.08,
+        "corroboration": 0.09,
+        "severity": 0.05,
+        "breadth": 0.0,
+        "actionability": 0.0,
+        "total": 0.62
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--4807954d-9bd6-4ee6-bdf9-49f7825b7712",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--29c1733a-a7e6-4bcc-ad62-a4de154d6290",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+            "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+            "published": "2026-12-30T07:23:20.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "report--29c1733a-a7e6-4bcc-ad62-a4de154d6290"
+            ],
+            "external_references": [
+              {
+                "source_name": "SecurityWeek",
+                "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+                "description": "ezTaxReturn Data Breach Impacts 2.6 Million People"
               }
             ],
             "labels": [
@@ -1603,287 +1822,21 @@
           }
         ]
       },
-      "stix_file": "stix/f5cf6f0d-314f-4258-a98a-ece8579d2133.json",
-      "supporting_source_details": [
-        {
-          "name": "Sky News Technology",
-          "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444"
-        }
-      ],
-      "corroboration_count": 2,
-      "confidence_note": null,
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "2b4ee437-39fe-4600-af85-43ebc78655da",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "primary_url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-      "primary_source": "SecurityWeek",
-      "supporting_sources": [
-        "The Hacker News"
-      ],
-      "published_at": "2026-12-29T13:00:19Z",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "why_it_matters": "Attack pattern consistent with adversaries gaining their first foothold in the environment. Independently corroborated by a second source.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.63,
-      "score_breakdown": {
-        "recency": 0.4,
-        "source_credibility": 0.08,
-        "corroboration": 0.15,
-        "severity": 0.0,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.63
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--db40d3d1-2f4f-4cfb-ac94-4c7d522a0ff7",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--9e077c93-6dfb-47c1-985a-9ea18f6188dc",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Red Hat Investigating Ansible Galaxy Hack",
-            "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-            "published": "2026-12-29T13:00:19.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--3ec0c800-a9ef-4d74-abca-0514b21685a6"
-            ],
-            "external_references": [
-              {
-                "source_name": "SecurityWeek",
-                "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-                "description": "Red Hat Investigating Ansible Galaxy Hack"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--3ec0c800-a9ef-4d74-abca-0514b21685a6",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/2b4ee437-39fe-4600-af85-43ebc78655da.json",
-      "supporting_source_details": [
-        {
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
-        }
-      ],
-      "corroboration_count": 2,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "500432e9-3b83-4bc3-ab91-1c80dcfeea70",
-      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-      "primary_url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
-      "primary_source": "Dark Reading",
-      "supporting_sources": [
-        "Engadget"
-      ],
-      "published_at": "2027-02-09T16:00:00Z",
-      "summary": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
-      "why_it_matters": "Primary exposure: Telecommunications sector(s). Independently corroborated by a second source.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [
-        "Telecommunications"
-      ],
-      "threat_types": [
-        "Other"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.628,
-      "score_breakdown": {
-        "recency": 0.4,
-        "source_credibility": 0.078,
-        "corroboration": 0.15,
-        "severity": 0.0,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.628
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--a5edaa8a-a155-48e1-a6cd-9d23a151fdd5",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--b821e05a-08ce-4fd9-9057-2a806e8e44d6",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-            "description": "CarPlay freezing or the screen flickering? Most glitches trace back to causes you can check yourself in minutes. Here's how to get the display back.",
-            "published": "2027-02-09T16:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "report--b821e05a-08ce-4fd9-9057-2a806e8e44d6"
-            ],
-            "external_references": [
-              {
-                "source_name": "Dark Reading",
-                "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
-                "description": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats"
-              }
-            ],
-            "labels": [
-              "Telecommunications"
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/500432e9-3b83-4bc3-ab91-1c80dcfeea70.json",
-      "supporting_source_details": [
-        {
-          "name": "Engadget",
-          "url": "https://www.engadget.com/2354543/carplay-screen-glitching-common-reasons"
-        }
-      ],
-      "corroboration_count": 2,
+      "stix_file": "stix/6e81a648-56d7-4fae-95ee-119bcff033f5.json",
+      "supporting_source_details": [],
+      "corroboration_count": 1,
       "confidence_note": "Affected countries could not be determined from available text.",
       "cve_details": {},
       "prevalent_days": 0
     },
     {
-      "id": "7704adc7-3006-4d48-b080-ce8ae006d722",
-      "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
-      "primary_url": "https://www.huntress.com/blog/halo2shell-halopsa",
-      "primary_source": "Huntress Labs Blog",
-      "supporting_sources": [
-        "BleepingComputer",
-        "NBC News Technology",
-        "Cyber Scoop"
-      ],
-      "published_at": "2026-12-28T00:00:00Z",
-      "summary": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
-      "why_it_matters": "Coverage across 4 independent sources increases analytical confidence.",
-      "attack_techniques": [],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Other"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.623,
-      "score_breakdown": {
-        "recency": 0.26,
-        "source_credibility": 0.083,
-        "corroboration": 0.255,
-        "severity": 0.025,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.623
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--c9755023-b9b7-4719-9ab5-aa5745f39625",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--a7608588-1e3f-4b82-95d0-d55e644c7ec3",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
-            "description": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
-            "published": "2026-12-28T00:00:00.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "report--a7608588-1e3f-4b82-95d0-d55e644c7ec3"
-            ],
-            "external_references": [
-              {
-                "source_name": "Huntress Labs Blog",
-                "url": "https://www.huntress.com/blog/halo2shell-halopsa",
-                "description": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers"
-              }
-            ],
-            "labels": []
-          }
-        ]
-      },
-      "stix_file": "stix/7704adc7-3006-4d48-b080-ce8ae006d722.json",
-      "supporting_source_details": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
-        },
-        {
-          "name": "NBC News Technology",
-          "url": "https://www.today.com/video/nasa-astronaut-takes-part-in-second-spacewalk-aboard-iss-275921989972"
-        },
-        {
-          "name": "Cyber Scoop",
-          "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc"
-        }
-      ],
-      "corroboration_count": 4,
-      "confidence_note": "Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "e8bf8e45-7b24-4801-bf34-8c07ce4a544f",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "primary_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+      "id": "ec64f8b9-9b44-4b7e-82a4-67f26da6467d",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "primary_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
       "primary_source": "BleepingComputer",
       "supporting_sources": [],
-      "published_at": "2026-12-29T08:14:58Z",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+      "published_at": "2026-12-30T13:58:29Z",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
       "why_it_matters": "A confirmed data incident indicates adversaries achieved persistent access and likely exfiltrated data, with downstream exposure risk for affected users and partners.",
       "attack_techniques": [],
       "attribution": [],
@@ -1895,47 +1848,47 @@
       ],
       "cves": [],
       "malware_families": [],
-      "score": 0.622,
+      "score": 0.597,
       "score_breakdown": {
         "recency": 0.4,
         "source_credibility": 0.082,
         "corroboration": 0.09,
-        "severity": 0.05,
+        "severity": 0.025,
         "breadth": 0.0,
         "actionability": 0.0,
-        "total": 0.622
+        "total": 0.597
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--6ae97ff8-be76-4822-b730-24d31a74f3c1",
+        "id": "bundle--7ddf8f99-05c9-4c0d-b987-f6948bb89eda",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--0f4bf69f-c5e5-4818-9daa-e87aaf0da6ec",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Citrix discloses breach, urges customers to rotate credentials",
-            "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
-            "published": "2026-12-29T08:14:58.000Z",
+            "id": "report--0b283ded-1c15-43dc-8f7c-ab82bff35c24",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Apache Software Foundation discloses breach, resets credentials",
+            "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+            "published": "2026-12-30T13:58:29.000Z",
             "report_types": [
               "threat-report"
             ],
             "object_refs": [
-              "report--0f4bf69f-c5e5-4818-9daa-e87aaf0da6ec"
+              "report--0b283ded-1c15-43dc-8f7c-ab82bff35c24"
             ],
             "external_references": [
               {
                 "source_name": "BleepingComputer",
-                "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
-                "description": "Citrix discloses breach, urges customers to rotate credentials"
+                "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+                "description": "Apache Software Foundation discloses breach, resets credentials"
               }
             ],
             "labels": []
           }
         ]
       },
-      "stix_file": "stix/e8bf8e45-7b24-4801-bf34-8c07ce4a544f.json",
+      "stix_file": "stix/ec64f8b9-9b44-4b7e-82a4-67f26da6467d.json",
       "supporting_source_details": [],
       "corroboration_count": 1,
       "confidence_note": "Affected countries could not be determined from available text.",
@@ -1943,20 +1896,152 @@
       "prevalent_days": 0
     },
     {
-      "id": "50bd0bb3-ed5c-43d1-af8c-f8dcb42437de",
-      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-      "primary_url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-      "primary_source": "The Record (Recorded Future)",
+      "id": "3d98bb1d-c8d6-4345-a9fc-2ab8baefaac5",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "primary_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "primary_source": "The Hacker News",
+      "supporting_sources": [
+        "Infosecurity Magazine"
+      ],
+      "published_at": "2026-12-25T22:10:54Z",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "why_it_matters": "Primary exposure: Government sector(s). Attack pattern consistent with adversaries gaining their first foothold in the environment. Independently corroborated by a second source.",
+      "attack_techniques": [
+        {
+          "technique_id": "T1566",
+          "technique_name": "Phishing",
+          "tactic": "Initial Access",
+          "confidence": "Low"
+        },
+        {
+          "technique_id": "T1059",
+          "technique_name": "Command and Scripting Interpreter",
+          "tactic": "Execution",
+          "confidence": "Low"
+        }
+      ],
+      "attribution": [],
+      "countries_affected": [],
+      "companies_affected": [],
+      "industries_affected": [
+        "Government"
+      ],
+      "threat_types": [
+        "Phishing",
+        "Social Engineering",
+        "Vulnerability"
+      ],
+      "cves": [],
+      "malware_families": [],
+      "score": 0.3947,
+      "score_breakdown": {
+        "recency": 0.1,
+        "source_credibility": 0.078,
+        "corroboration": 0.15,
+        "severity": 0.05,
+        "breadth": 0.0167,
+        "actionability": 0.0,
+        "total": 0.3947
+      },
+      "stix_bundle": {
+        "type": "bundle",
+        "id": "bundle--5d591691-0f7d-4b0e-9963-14c5087ed397",
+        "objects": [
+          {
+            "type": "report",
+            "spec_version": "2.1",
+            "id": "report--492f15ab-ab76-4553-9d96-d652c52a3b80",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+            "description": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+            "published": "2026-12-25T22:10:54.000Z",
+            "report_types": [
+              "threat-report"
+            ],
+            "object_refs": [
+              "attack-pattern--327c653e-7881-444e-80cd-ae7d0a845d60",
+              "attack-pattern--d4829b49-1558-42e1-a378-31ee4eb2ad2f"
+            ],
+            "external_references": [
+              {
+                "source_name": "The Hacker News",
+                "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+                "description": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+              }
+            ],
+            "labels": [
+              "Government"
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--327c653e-7881-444e-80cd-ae7d0a845d60",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Phishing",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1566",
+                "url": "https://attack.mitre.org/techniques/T1566/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "initial-access"
+              }
+            ]
+          },
+          {
+            "type": "attack-pattern",
+            "spec_version": "2.1",
+            "id": "attack-pattern--d4829b49-1558-42e1-a378-31ee4eb2ad2f",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Command and Scripting Interpreter",
+            "external_references": [
+              {
+                "source_name": "mitre-attack",
+                "external_id": "T1059",
+                "url": "https://attack.mitre.org/techniques/T1059/"
+              }
+            ],
+            "kill_chain_phases": [
+              {
+                "kill_chain_name": "mitre-attack",
+                "phase_name": "execution"
+              }
+            ]
+          }
+        ]
+      },
+      "stix_file": "stix/3d98bb1d-c8d6-4345-a9fc-2ab8baefaac5.json",
+      "supporting_source_details": [
+        {
+          "name": "Infosecurity Magazine",
+          "url": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m"
+        }
+      ],
+      "corroboration_count": 2,
+      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
+      "cve_details": {},
+      "prevalent_days": 0
+    },
+    {
+      "id": "67b5ddcb-bf35-428f-a2c4-4af6a3b58fa0",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "primary_url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "primary_source": "Dark Reading",
       "supporting_sources": [],
-      "published_at": "2026-12-29T13:00:00Z",
-      "summary": "Russia\u2019s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+      "published_at": "2026-12-23T20:00:16Z",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "why_it_matters": "Primary exposure: Government sector(s).",
       "attack_techniques": [],
       "attribution": [],
-      "countries_affected": [
-        "Ukraine",
-        "Russia"
-      ],
+      "countries_affected": [],
       "companies_affected": [],
       "industries_affected": [
         "Government"
@@ -1966,40 +2051,40 @@
       ],
       "cves": [],
       "malware_families": [],
-      "score": 0.5867,
+      "score": 0.2847,
       "score_breakdown": {
-        "recency": 0.4,
-        "source_credibility": 0.08,
+        "recency": 0.1,
+        "source_credibility": 0.078,
         "corroboration": 0.09,
         "severity": 0.0,
         "breadth": 0.0,
         "actionability": 0.0167,
-        "total": 0.5867
+        "total": 0.2847
       },
       "stix_bundle": {
         "type": "bundle",
-        "id": "bundle--b8ce8722-8453-44ff-9d86-369eefa60114",
+        "id": "bundle--e3ff303b-18f3-4790-b1cf-5c48d0aa46f2",
         "objects": [
           {
             "type": "report",
             "spec_version": "2.1",
-            "id": "report--cb8e1648-cd65-4372-a766-5eb3c55e0885",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
-            "description": "Russia\u2019s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
-            "published": "2026-12-29T13:00:00.000Z",
+            "id": "report--82fc125a-118b-4fc9-8a34-4868d7dec51a",
+            "created": "2026-12-30T14:46:03.000Z",
+            "modified": "2026-12-30T14:46:03.000Z",
+            "name": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+            "description": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+            "published": "2026-12-23T20:00:16.000Z",
             "report_types": [
               "threat-report"
             ],
             "object_refs": [
-              "report--cb8e1648-cd65-4372-a766-5eb3c55e0885"
+              "report--82fc125a-118b-4fc9-8a34-4868d7dec51a"
             ],
             "external_references": [
               {
-                "source_name": "The Record (Recorded Future)",
-                "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
-                "description": "Russia arrests cybersecurity executive suspected of spying for Ukraine"
+                "source_name": "Dark Reading",
+                "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+                "description": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
               }
             ],
             "labels": [
@@ -2008,205 +2093,16 @@
           }
         ]
       },
-      "stix_file": "stix/50bd0bb3-ed5c-43d1-af8c-f8dcb42437de.json",
+      "stix_file": "stix/67b5ddcb-bf35-428f-a2c4-4af6a3b58fa0.json",
       "supporting_source_details": [],
       "corroboration_count": 1,
-      "confidence_note": null,
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "39d046ee-d9c2-409f-975d-9620434dc410",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "primary_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
-      "primary_source": "SecurityWeek",
-      "supporting_sources": [],
-      "published_at": "2026-12-29T10:25:43Z",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "why_it_matters": "A zero-day vulnerability is being actively exploited before a vendor patch is available, leaving all unmitigated installations at immediate and unmitigable risk. Attack pattern consistent with adversaries gaining their first foothold in the environment.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.57,
-      "score_breakdown": {
-        "recency": 0.4,
-        "source_credibility": 0.08,
-        "corroboration": 0.09,
-        "severity": 0.0,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.57
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--767a651b-d093-49f5-840a-b0a9757c6b22",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--391b4f78-552b-42df-b177-ff2628f168fa",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-            "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-            "published": "2026-12-29T10:25:43.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--1163d19a-8093-4ad6-9355-eb18a1d67bd2"
-            ],
-            "external_references": [
-              {
-                "source_name": "SecurityWeek",
-                "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
-                "description": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--1163d19a-8093-4ad6-9355-eb18a1d67bd2",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/39d046ee-d9c2-409f-975d-9620434dc410.json",
-      "supporting_source_details": [],
-      "corroboration_count": 1,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
-      "cve_details": {},
-      "prevalent_days": 0
-    },
-    {
-      "id": "cc82827d-fe8a-4bd9-8c69-fee0a455981b",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "primary_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "primary_source": "The Hacker News",
-      "supporting_sources": [],
-      "published_at": "2026-12-29T04:18:04Z",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "why_it_matters": "An official security advisory has been published. Prompt patching is strongly recommended before adversaries weaponise the disclosed vulnerability. Attack pattern consistent with adversaries gaining their first foothold in the environment.",
-      "attack_techniques": [
-        {
-          "technique_id": "T1190",
-          "technique_name": "Exploit Public-Facing Application",
-          "tactic": "Initial Access",
-          "confidence": "Low"
-        }
-      ],
-      "attribution": [],
-      "countries_affected": [],
-      "companies_affected": [],
-      "industries_affected": [],
-      "threat_types": [
-        "Zero-Day",
-        "Vulnerability"
-      ],
-      "cves": [],
-      "malware_families": [],
-      "score": 0.568,
-      "score_breakdown": {
-        "recency": 0.4,
-        "source_credibility": 0.078,
-        "corroboration": 0.09,
-        "severity": 0.0,
-        "breadth": 0.0,
-        "actionability": 0.0,
-        "total": 0.568
-      },
-      "stix_bundle": {
-        "type": "bundle",
-        "id": "bundle--117f137f-c6a1-48cd-8601-cca227c42e81",
-        "objects": [
-          {
-            "type": "report",
-            "spec_version": "2.1",
-            "id": "report--9bc8bc31-aa66-46c6-9e8b-54fec4e80ac1",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-            "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-            "published": "2026-12-29T04:18:04.000Z",
-            "report_types": [
-              "threat-report"
-            ],
-            "object_refs": [
-              "attack-pattern--62c5cac7-07d6-47ea-bf34-9f0efebb921c"
-            ],
-            "external_references": [
-              {
-                "source_name": "The Hacker News",
-                "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-                "description": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
-              }
-            ],
-            "labels": []
-          },
-          {
-            "type": "attack-pattern",
-            "spec_version": "2.1",
-            "id": "attack-pattern--62c5cac7-07d6-47ea-bf34-9f0efebb921c",
-            "created": "2026-12-29T15:31:48.000Z",
-            "modified": "2026-12-29T15:31:48.000Z",
-            "name": "Exploit Public-Facing Application",
-            "external_references": [
-              {
-                "source_name": "mitre-attack",
-                "external_id": "T1190",
-                "url": "https://attack.mitre.org/techniques/T1190/"
-              }
-            ],
-            "kill_chain_phases": [
-              {
-                "kill_chain_name": "mitre-attack",
-                "phase_name": "initial-access"
-              }
-            ]
-          }
-        ]
-      },
-      "stix_file": "stix/cc82827d-fe8a-4bd9-8c69-fee0a455981b.json",
-      "supporting_source_details": [],
-      "corroboration_count": 1,
-      "confidence_note": "ATT&CK technique mappings are inferred from keyword matching and may not reflect confirmed adversary TTPs. Affected countries could not be determined from available text.",
+      "confidence_note": "Affected countries could not be determined from available text.",
       "cve_details": {},
       "prevalent_days": 0
     }
   ],
-  "total_items_collected": 1325,
-  "total_items_after_dedupe": 101,
+  "total_items_collected": 1347,
+  "total_items_after_dedupe": 92,
   "generation_notes": [],
   "sources_queried": [
     {
@@ -3014,7 +2910,7 @@
     "Proofpoint Threat Intelligence": 10,
     "SentinelOne Blog": 10,
     "Huntress Labs Blog": 50,
-    "Graham Cluley": 0,
+    "Graham Cluley": 20,
     "BleepingComputer": 15,
     "Recorded Future News": 50,
     "Tenable Blog": 10,
@@ -3054,7 +2950,7 @@
     "ABC News Technology": 25,
     "Politico Cybersecurity": 30,
     "NBC News Technology": 25,
-    "The Washington Post Technology": 2,
+    "The Washington Post Technology": 4,
     "The Independent Technology": 0,
     "Mashable Tech": 50
   }
